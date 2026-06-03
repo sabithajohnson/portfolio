@@ -1,0 +1,133 @@
+html {
+    scroll-behavior: smooth;
+    scrollbar-gutter: stable; 
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #1624e9;
+    overflow-x: hidden;
+}
+
+
+section {
+    scroll-margin-top: 56px; 
+}
+
+
+hr {
+    height: 4px;
+    border-radius: 10px;
+}
+
+
+.text-primary {
+    color: #0d6efd !important;
+}
+
+#home h1 span {
+    background: linear-gradient(45deg, #0d6efd, #2dd0f5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+
+.navbar-brand {
+    letter-spacing: 1px;
+}
+
+.navbar-nav .nav-link {
+    position: relative;
+    transition: color  0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #0d6efd !important;
+}
+
+
+@media (min-width: 992px) {
+    .navbar-nav .nav-link::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: 2px;
+        left: 10%;
+        background-color: #f5bd7dde;
+        transition: width  all 0.3s ease;
+    }
+    .navbar-nav .nav-link:hover::after {
+        width: 80%;
+    }
+}
+
+
+#education .card {
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow   0.3s ease;
+}
+
+#education .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.08) !important;
+}
+
+
+#internships .border-start {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+#internships .border-start:hover {
+    transform: translateX(6px);
+    box-shadow: 0 0.5rem 1.5rem rgba(243, 191, 191, 0.795) !important;
+}
+
+
+#skills .p-4 {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(255, 164, 164, 0.938);
+}
+
+#skills .p-4:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05) !important;
+    background-color: #d88282 !important;
+}
+
+
+#projects .card {
+    overflow: hidden; 
+    transition: box-shadow 0.3s ease;
+}
+
+#projects .card img {
+    transition: transform 0.5s ease;
+}
+
+#projects .card:hover img {
+    transform: scale(1.04);
+}
+
+#projects .card:hover {
+    box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.1) !important;
+}
+
+
+#contact .form-control {
+    border: 1px solid rgba(255, 128, 128, 0.1);
+    padding: 0.75rem 1rem;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#contact .form-control::placeholder {
+    color: rgba(255, 198, 198, 0.4);
+}
+
+
+#contact .form-control:focus {
+    background-color: #77bbff !important;
+    color: #ecbebe !important;
+    border-color: #1972f7;
+    box-shadow: 0 0 0 0.25rem rgb(226, 169, 169);
+}
